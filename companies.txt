@@ -1,0 +1,20 @@
+AAPL,Apple Inc.
+MSFT,Microsoft Corporation
+GOOGL,Alphabet Inc.
+AMZN,Amazon.com Inc.
+TSLA,Tesla Inc.
+META,Meta Platforms Inc.
+NVDA,NVIDIA Corporation
+JPM,JPMorgan Chase & Co.
+NFLX,Netflix Inc.
+AMD,Advanced Micro Devices
+INTC,Intel Corporation
+BABA,Alibaba Group
+DIS,Walt Disney Company
+PYPL,PayPal Holdings
+UBER,Uber Technologies
+SHOP,Shopify Inc.
+COIN,Coinbase Global
+PLTR,Palantir Technologies
+RBLX,Roblox Corporation
+SNOW,Snowflake Inc.
